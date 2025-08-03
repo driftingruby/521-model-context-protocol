@@ -44,5 +44,6 @@ module Example
       g.test_framework    nil
       g.jbuilder          false
     end
+    config.hosts << "b69340af24ec.ngrok-free.app"
   end
 end
